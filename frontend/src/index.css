@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  /* Purple / White / Black / Orange palette - global tokens */
+  --bg: #f4f1ff; /* page background - very light purple */
+  --surface: #ffffff; /* main card/surface */
+  --surface2: #fbf8ff;
+  --bg2: rgba(255,255,255,0.6);
+  --bg3: #f3eefc;
+  --text: #0b0f16; /* near-black for primary text */
+  --text2: #374151; /* secondary text */
+  --text3: #6b7280;
+  --accent: #6c63ff; /* purple */
+  --accent2: #ff7a59; /* orange */
+  --accent3: #1f2937; /* dark/black accent */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --border: rgba(11,15,22,0.06);
+  --radius: 12px;
+  --radius2: 10px;
+  --shadow: 0 8px 24px rgba(16,24,40,0.06);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f1ff; /* subtle light purple */
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
